@@ -1,0 +1,1 @@
+Execution order: extract.pull → transform.transform → load.load → queries → app callbacks. The release manifest skips unchanged inputs; set a new release key or explicitly migrate the database when changing the schema/transformation specification. See the root README and TEACHING_CODE.md.

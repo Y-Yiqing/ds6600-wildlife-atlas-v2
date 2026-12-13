@@ -1,0 +1,1 @@
+The published dictionary is index.html. The ER relationships and DBML are generated from src/model.py using tools/build_docs.py. release.html shows the published release counts. sources.html records data and code attribution.

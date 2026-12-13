@@ -1,0 +1,108 @@
+{
+  "tables": {
+    "videos": 18593,
+    "taxa": 7,
+    "taxon_map": 7,
+    "observations": 1154886,
+    "behavior_labels": 18,
+    "video_labels": 32759,
+    "video_matches": 287
+  },
+  "raw_digest": "4de268f786f794849a206579eec97b308def28fb441f5c240559dff8cf563c7a",
+  "inventory": [
+    {
+      "source_id": "mammalps",
+      "grain": "frame",
+      "videos": 2459
+    },
+    {
+      "source_id": "panaf20k",
+      "grain": "video",
+      "videos": 15634
+    },
+    {
+      "source_id": "panaf500",
+      "grain": "frame",
+      "videos": 500
+    }
+  ],
+  "clip_query": {
+    "total": 15634,
+    "first_n": 1153,
+    "second_n": 6304,
+    "both": 1095,
+    "b_without_a": 5209
+  },
+  "mixed_excluded": {
+    "total": 15583,
+    "first_n": 1149,
+    "second_n": 6287,
+    "both": 1091,
+    "b_without_a": 5196
+  },
+  "walking": {
+    "annotations": 251409,
+    "source_videos": 1124,
+    "contexts": [
+      {
+        "activity": "foraging",
+        "observations": 153234,
+        "videos": 683
+      },
+      {
+        "activity": "vigilance",
+        "observations": 31454,
+        "videos": 214
+      },
+      {
+        "activity": "unknown",
+        "observations": 1893,
+        "videos": 19
+      },
+      {
+        "activity": "courtship",
+        "observations": 1715,
+        "videos": 13
+      },
+      {
+        "activity": "marking",
+        "observations": 214,
+        "videos": 3
+      },
+      {
+        "activity": "camera_reaction",
+        "observations": 120,
+        "videos": 1
+      },
+      {
+        "activity": "chasing",
+        "observations": 96,
+        "videos": 1
+      },
+      {
+        "activity": "escaping",
+        "observations": 95,
+        "videos": 1
+      },
+      {
+        "activity": "playing",
+        "observations": 60,
+        "videos": 2
+      },
+      {
+        "activity": "grooming",
+        "observations": 13,
+        "videos": 1
+      }
+    ]
+  },
+  "warm_query_ms": [
+    453.9,
+    457.0,
+    509.5,
+    574.5,
+    476.1
+  ],
+  "location": "local Python client to Neon, pooled read-only role",
+  "schema_keys_and_full_tables_equal": true
+}
