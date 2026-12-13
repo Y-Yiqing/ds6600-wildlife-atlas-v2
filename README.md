@@ -32,7 +32,7 @@ Notes for a future reader:
 - **PanAf20K.** Each flag is the string `True` or `False`. Each CSV also stores the same flags as a list in a `label` column, and the pipeline stops if the two disagree. The CSV a video comes from is stored as `videos.split`. 51 videos are tagged *no behaviour* together with another behavior. They are kept and flagged, and the dashboard can leave them out.
 - **GBIF.** Matching sends the name with its family. Fox, hare, roe deer, chimpanzee and gorilla are deliberately resolved only to genus. The seven replies are frozen in `data/sample/gbif/`, and a changed name, rank or key stops the load for review. The pipeline makes seven GBIF calls in total.
 
-Full credits for each dataset and its authors are in [docs/sources.html](https://y-yiqing.github.io/ds6600-wildlife-atlas/sources.html).
+Full credits for each dataset and its authors are in [docs/sources.html](https://y-yiqing.github.io/ds6600-wildlife-atlas-v2/sources.html).
 
 ## How the pipeline works
 
@@ -64,7 +64,7 @@ PostgreSQL 16: Neon in production and a local container for the sample. There ar
 
 Video IDs are unique only within a source, so most keys are compound, for example (`source_id`, `video_id`, `frame_id`, `animal_id`) for an observation.
 
-**Documentation:** [Public database guide on dbdocs](https://dbdocs.io/y-yiqing/ds6600-wildlife-atlas). [y-yiqing.github.io/ds6600-wildlife-atlas](https://y-yiqing.github.io/ds6600-wildlife-atlas/) has the field dictionary, the ER diagram, the [DBML schema](docs/wildlife.dbml) and an example SQL query. `tools/build_docs.py` generates all of it from `src/model.py`.
+**Documentation:** [Public database guide on dbdocs](https://dbdocs.io/y-yiqing/ds6600-wildlife-atlas). [y-yiqing.github.io/ds6600-wildlife-atlas-v2](https://y-yiqing.github.io/ds6600-wildlife-atlas-v2/) has the field dictionary, the ER diagram, the [DBML schema](docs/wildlife.dbml) and an example SQL query. `tools/build_docs.py` generates all of it from `src/model.py`.
 
 ## Running this yourself
 
